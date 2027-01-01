@@ -9,8 +9,7 @@ bool reverse(string &word,int i){
 
 }
 int main() {
-    string word = "hello";
-
+    string word = "helleh";
     cout<<reverse(word,0);
 
     return 0;
